@@ -17,4 +17,4 @@ jupyter notebook   # or open the .ipynb files directly in VS Code
 Run each notebook from top to bottom (Run All). No external download is needed because the datasets ship with Statsmodels.
 
 ## Video
-Link: *(add your recorded video link here)*
+Link: *(https://drive.google.com/file/d/1xmYijcuRJZm1VMTfs8rUUxyzDMYV8eH0/view?usp=sharing)*
